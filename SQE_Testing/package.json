@@ -1,0 +1,13 @@
+{
+  "name": "careerfit-ai-sqe-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "allure:generate": "allure generate reports/allure-results -o reports/allure-report --clean",
+    "allure:open": "allure open reports/allure-report"
+  },
+  "devDependencies": {
+    "allure-commandline": "^2.34.1"
+  }
+}
+

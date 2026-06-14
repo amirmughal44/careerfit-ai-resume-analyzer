@@ -1,0 +1,10 @@
+pytest
+pytest-playwright
+playwright
+selenium
+webdriver-manager
+allure-pytest
+pytest-cov
+reportlab
+python-docx
+

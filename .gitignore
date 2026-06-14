@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Virtual environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Generated datasets and runtime data
+dataset/*.csv
+data/*
+!data/.gitkeep
+
+# Generated reports and test artifacts
+reports/*
+!reports/.gitkeep
+SQE_Testing/reports/
+SQE_Testing/Evidence/
+SQE_Testing/node_modules/
+SQE_Testing/package-lock.json
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
