@@ -33,5 +33,4 @@ jobs:
       - name: Run white-box tests
         run: |
           pip install pytest pytest-cov
-          pytest SQE_Testing/tests/whitebox -v
-
+          pytest SQE_Testing/tests/whitebox -v -o addopts=""
